@@ -1,0 +1,11 @@
+{
+    "scope": "x_snc_test_flu_sc",
+    "scopeId": "aac2424f877c7690bf07400c8bbb35c6",
+    "name": "Test Fluent App Source Controll",
+    "accessControls": {
+        "runtimeAccessTracking": "none"
+    },
+    "licensing": {
+        "enforceLicense": "none"
+    }
+}
